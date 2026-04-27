@@ -1,0 +1,15 @@
+/build/
+/dist/
+*.o
+*.a
+*.so
+*.ko
+*.d
+*.dSYM/
+*.log
+*.tmp
+*.bak
+*.swp
+*.iso
+*.bak
+/.vscode/
